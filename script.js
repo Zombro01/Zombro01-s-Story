@@ -9,6 +9,7 @@ function page(num) {
         <p>
         <li>Im 16 <button popovertarget="popup" class="hidden-button" style="cursor: progress; text-decoration: underline;">years</button> old.
         <li>I like coding, even though im not the best at it.
+        <li>I mod my old consoles.
         <li>My top favorite game is Minecraft.
         <li>I would much rather be at school than spend all my time at home.
         <li>I have too many intrests and can never finish a project.
@@ -24,7 +25,12 @@ function page(num) {
         <p>Some big events in my life include...</br>WIP...</p>`
     };
     if (num == 2) {rat += 1;}
-    if (rat >= 50) {offline();};
+    if (rat >= 7) {
+        document.getElementById("popup1").togglePopover();
+        if (rat >= 50) {
+            offline();
+        };
+    };
     document.getElementById("pages").innerHTML = pages[num] || `<error>smt went wrong</error>`;
     const navButtons = document.getElementsByClassName("nav-button");
     for (let i = 0; i < navButtons.length; i++) {

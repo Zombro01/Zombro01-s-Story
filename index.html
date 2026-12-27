@@ -6,15 +6,29 @@
     <title>Zombro01's Story</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <script src="script.js"></script>
 </head>
-<body>
+<body id="body">
 
-    <div class="box">
+    <div class="introbox">
         <h1>My Story</h1>
         <hr>
-        <e><span class="animation1">Hello!</span><span class="animation2"> I go by <b>Zombro01.</b></span></e>
-        <p>Well... that's my most common username. I wouldn't give out my REAL name :)</p>
+        <p><span class="animation1" style="display: inline-block;">Hello!</span><span class="animation2"> I go by <b>Zombro01.</b></span></p>
+        <p class="third">Im not too great at coding, but i hope this site helps you get to know me better!</p>
     </div>
 
+    <div class="mainbox">
+        <div class="nav">
+            <button class="nav-button" id="1" onclick="page(1)">About Me</button>
+            <button class="nav-button" id="2" onclick="page(2); scrollimg();" popovertarget="popup1">Pets</button>
+            <button disabled title="WORK IN PROGRESS" class="nav-button-d" id="3" onclick="page(3)">Big Life Events</button>
+        </div>
+        <hr>
+        <div id="pages" class="pages">
+            <h2 style="justify-content: center;display: flex; flex-direction: row;">Click through the buttons above!</h2>
+        </div>
+        <div id="popup" popover><p>this is a mesurement of time (in case you didnt know)</p></div>
+        <div id="popup1" popover><p>please dont spam the Pets button because it breaks the img scrolling script.</p></div>
+    </div>
 </body>
 </html>

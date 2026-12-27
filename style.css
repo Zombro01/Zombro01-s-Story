@@ -1,3 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+
 body {
     background-color: #bac8b1;
     margin: 0;
@@ -6,19 +10,21 @@ body {
 }
 
 @keyframes appear {
-  from {left: 0px; color: transparent;}
-  to {left: 200px; color: black;}
+  0% {transform: translateY(40px);opacity: 0;}
+  25% {opacity: 0;}
+  100% {transform: translateY(0); opacity: 1;}
 }
 
 @keyframes appear2 {
-  from {color: transparent;}
-  to {color: black;}
+  from {opacity: 0;}
+  to {opacity: 1;}
 }
 
 .animation1 {
   animation-name: appear;
-  animation-duration: 1s;
-  animation-fill-mode: backwards;
+  animation-duration: 1.5s;
+  animation-delay: -0.5s;
+  animation-fill-mode: forwards;
 }
 
 .animation2 {
@@ -28,17 +34,77 @@ body {
   animation-fill-mode: backwards;
 }
 
-p {
+p.third {
   animation-name: appear2;
   animation-duration: 1s;
   animation-delay: 5.5s;
   animation-fill-mode: backwards;
 }
 
-.box {
+.introbox {
     background-color: #bac8b1;
     margin: 30px;
     padding: 20px;
     border: 5px solid #000;
     border-radius: 25px 25px;
+}
+.mainbox {
+    background-color: #bac8b1;
+    margin: 30px;
+    padding: 20px;
+    border: 5px solid #000;
+    border-radius: 25px 25px;
+}
+.nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-bottom: 20px;
+  gap: 100px;
+}
+
+.nav-button {
+  background-color: #404e3b;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 0 10px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px 5px;
+}
+
+.nav-button-d {
+  background-color: #898989;
+  color: #3c3c3c;
+  border: black 2px solid;
+  padding: 10px 20px;
+  margin: 0 10px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px 5px;
+  cursor: not-allowed
+}
+
+div.pages {
+  margin-left: 20px;
+}
+
+.hidden-button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+}
+
+.dog-image {
+  height: 500px;
+  border-radius: 15px;
+  border: 3px solid #000;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
 }

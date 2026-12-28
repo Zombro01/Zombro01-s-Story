@@ -5,14 +5,15 @@ I made this site because I thought it would be fun to try to learn some javascri
 
 </br>
 
- - [x] working site with css
- - [x] buttons that switches "pages"
- - [x] working javascript
+ - [x] Working site with css
+ - [x] Buttons that switches "pages"
+ - [x] Working javascript
  - [x] About Me page
- - [x] image scrolling of my dog page
- - [x] hidden page
+ - [x] Image scrolling of my dog page
+ - [x] Hidden page
+ - [x] Projects page
  - [ ] Big Life Events page
- - [ ] small minigame page
+ - [ ] Small minigame page
 
 </br>
 
@@ -29,7 +30,7 @@ About me page:
 ![About Me page](./github-screenshots/AboutMe.jpg)
 
 Pets page:
-![About Me page](./github-screenshots/Pets.jpg)
+![Pets page](./github-screenshots/Pets.jpg)
 
-About me page:
-![About Me page](./github-screenshots/RAT.jpg)
+Hidden page:
+![Hidden page](./github-screenshots/RAT.jpg)

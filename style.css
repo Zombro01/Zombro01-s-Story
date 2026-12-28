@@ -60,7 +60,17 @@ p.third {
   flex-direction: row;
   justify-content: center;
   margin-bottom: 20px;
-  gap: 100px;
+  gap: 15px;
+}
+
+ul {
+  margin-bottom: 8px;
+  list-style-type: square;
+}
+
+.projects li {
+  padding: 5px;
+  list-style-image: url('checks/1e.png');
 }
 
 .nav-button {
@@ -107,4 +117,9 @@ div.pages {
   display: flex;
   flex-direction: column;
   margin-bottom: 15px;
+}
+
+a {
+  color: #000;
+  text-decoration: none;
 }
